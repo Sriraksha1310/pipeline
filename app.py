@@ -7,5 +7,5 @@ def home():
   version=os.getenv("APP_VERSION","v1.0")
   return f"<h1>hello students!running build container:{version} </h1>
 if __name__ == "__main__":
-  app.run("host=0.0.0.0" ,port=5000)
+  app.run(host="0.0.0.0" ,port=5000)
   
