@@ -27,7 +27,7 @@ pipeline{
         steps{
           echo "pushing image"
           bat "docker push ${REGISTRY}/${IMAGE_NAME}:${BUILD_NUMBER}"
-          bat "docker push ${REGISTRY}/${IMAGE_NAME}:latest."
+          bat "docker push ${REGISTRY}/${IMAGE_NAME}:latest"
         }
       }
     }
