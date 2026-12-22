@@ -2,7 +2,7 @@ pipeline{
   agent any
     environment{
       REGISTRY="localhost:5000"
-      IMAGE_NAME="student-demo-app
+      IMAGE_NAME="student-demo-app"
     }
     stages{
       stage("1.checkout"){
