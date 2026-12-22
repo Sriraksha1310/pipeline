@@ -14,7 +14,7 @@ pipeline{
       stage("2.Application and build"){
         steps{
           echo "checking python application"
-          bat ""C://Users//HP//AppData//Local//Microsoft//WindowsApps//python.exe"" -m py_compile app.py"
+          bat '"C://Users//HP//AppData//Local//Microsoft//WindowsApps//python.exe" -m py_compile app.py'
         }
       }
       stage("3. build and tag"){
